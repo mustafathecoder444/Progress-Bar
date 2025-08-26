@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        .bg-info{
+            background-color: teal !important;
+        }
+        @keyframes fillbar {
+            from{width: 0%;}
+            to{width: 100%;}
+        }
+        .progress-bar{
+            animation: fillbar 5s linear forwards;
+        }
+    </style>
+</head>
+<body>
+    <h1>Progress</h1>
+        <p class="ms-4">Maths</p><div class="progress mb-4 m-3" style="height: 30px; width: 40%;" >
+        <div class="progress-bar bg-success" style="width: 100%;"></div>
+        </div>
+        <p class="ms-4">Pakistan Studies</p><div class="progress mb-4 m-3" style="height: 30px; width: 40%;">
+            <div class="progress-bar bg-primary" style="width: 100%;"></div>
+        </div>
+        <p class="ms-4">Islamiat</p><div class="progress mb-4 m-3" style="height: 30px; width: 40%;">
+             <div class="progress-bar bg-secondary" style="width: 100%;"></div>
+        </div>
+        <p class="ms-4">English</p><div class="progress mb-4 m-3" style="height: 30px; width: 40%;">
+           <div class="progress-bar bg-primary bg-info" style="width: 100%;"></div>
+        </div>
+       <h2>Loading</h2>
+         <div class="progress mb-4 m-3" style="height: 30px;">
+            <div class="progress-bar bg-success" style="width: 100%;"></div>
+         </div>
+</body>
+</html>
